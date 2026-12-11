@@ -2,7 +2,7 @@
 
 **Adhiti Murthy** · Plano West Senior High School · Independent research, 2026–27 (school science fair, then DRSEF)
 
-**Status:** All experiments are complete and verified; the results are final at commit `959e575` with 158 tests passing. This is a public summary repository. The source code lives in a private repository during competition season and is available to judges on request.
+**Status:** **All experiments are complete and verified; the results are final at commit `959e575` with 158 tests passing. This is a public summary repository. The source code lives in a private repository during competition season.**
 
 ---
 
